@@ -11,7 +11,7 @@ let code2 = (80 - 40) / 1;
 let code3 = 79 % 40;
 
 //v ariable named `message`
-let message = "The vault has been secured. The combination is:0000";
+let message = "The vault has been secured. The combination is:10-40-39";
 
 // variable named `codeA` 
 let codeA = code1 + "-" + code2 + "-" + code3;
